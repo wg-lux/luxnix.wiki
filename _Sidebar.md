@@ -1,5 +1,6 @@
 ###  Luxnix Documentation
 - [[Flake.nix & Garbage Collection]]
+- [[Access Management]]
 - [[Roles]]
 - [[LX Cheatsheet]]
 
