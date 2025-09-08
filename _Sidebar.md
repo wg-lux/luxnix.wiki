@@ -5,11 +5,12 @@
 - [[LX Cheatsheet]]
 - [[Deployment Guide]]
 - [[Development]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
-- [[]]
+- [[Hardware Setup]]
+- [[Network Architecture]]
+- [[Security Improvements]]
+- [[Security]]
+- [[Service Architecture]]
+- [[User Management]]
 
 ### Database Documentation
 - [[Postgres Config Guide]]
