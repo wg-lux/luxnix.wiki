@@ -21,4 +21,5 @@
 
 ### Ansible
 - [[Ansible CMDB Readme]]
+- [[Process flow of creating Hosts, Roles, Groups]]
 - [[Adding a New User Configuration]]
