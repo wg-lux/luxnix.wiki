@@ -11,6 +11,7 @@
 - [[Security]]
 - [[Service Architecture]]
 - [[User Management]]
+- [[Luxnix Setup Excalidraw]]
 
 ### Database Documentation
 - [[Postgres Config Guide]]
