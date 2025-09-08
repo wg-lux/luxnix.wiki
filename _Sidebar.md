@@ -1,2 +1,2 @@
-###  Nix & Garbage Collection
+###  Luxnix
 - [[Flake.nix & Garbage Collection]]
