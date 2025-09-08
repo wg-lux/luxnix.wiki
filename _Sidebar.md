@@ -7,3 +7,4 @@
 - [[Postgres Config Guide]]
 - [[Postgres Documentation]]
 - [[Postgres gc-10 Declarative Setup Summary]]
+- [[Endoreg Central Architecture]]
