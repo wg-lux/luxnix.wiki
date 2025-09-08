@@ -24,3 +24,4 @@
 - [[Process flow of creating Hosts, Roles, Groups]]
 - [[Adding a New User Configuration]]
 - [[Maintenance & Security: Auto Update #6]]
+- [[Home Configuration Autoconf Flow (Step-by-Step)]]
