@@ -1,4 +1,5 @@
 ###  Luxnix Documentation
+- [[Installation Guide - NixOS and Setting Up Luxnix]]
 - [[Flake.nix & Garbage Collection]]
 - [[Access Management]]
 - [[Roles]]
