@@ -7,4 +7,4 @@
 - [[Postgres Config Guide]]
 - [[Postgres Documentation]]
 postgres-gc10-declarative-setup-summary
-- [[postgres gc10 Declarative Setup Summary]]
+- [[Postgres gc-10 Declarative Setup Summary]]
