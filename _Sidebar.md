@@ -38,6 +38,20 @@
 - [[Autoconfig- create inventory.yml using Python Script]]
 - [[Updated : Generating home config files using autoconfig]]
 
+### Devlog
+- [[git]]
+- [[vscode]]
+- [[fix_long_lines]]
+- [[kernel]]
+- [[keycloak-setup]]
+- [[network]]
+- [[setup-mail]]
+- [[setup-s04]]
+- [[syncthing]]
+- [[2025-01-29 - postgres]]
+
+
+
 ### Figures
 - [[Diagram for Luxnix]]
 - [[Cloudflare-traefik]]
