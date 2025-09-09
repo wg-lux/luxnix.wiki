@@ -1,6 +1,6 @@
 ###  Luxnix Documentation
 - [[Installation Guide - NixOS and Setting Up Luxnix]]
-- [[]]
+- [[Daigram for Luxnix]]
 - [[Flake.nix & Garbage Collection]]
 - [[Access Management]]
 - [[Roles]]
