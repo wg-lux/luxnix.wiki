@@ -17,9 +17,8 @@
 - [[NixOs Configuration Testing with Eval]]  
 - [[System Language Change]]  
 - [[Roles Documentation]]  
-- [[Doc Maintenance Schedule]]  
-
-
+- [[Doc Maintenance Schedule]]
+- [[Luxnix Server Setup with example]]  
 
 
 ### Database Documentation
