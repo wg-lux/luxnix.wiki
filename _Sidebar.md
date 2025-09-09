@@ -1,6 +1,5 @@
 ###  Luxnix Documentation
 - [[Installation Guide - NixOS and Setting Up Luxnix]]
-- [[Daigram for Luxnix]]
 - [[Flake.nix & Garbage Collection]]
 - [[Access Management]]
 - [[Roles]]
@@ -37,6 +36,14 @@
 - [[Guide to Define New Setting With Example]]
 - [[Autoconfig- create inventory.yml using Python Script]]
 - [[Updated : Generating home config files using autoconfig]]
+
+### Figures
+- [[Diagram for Luxnix]]
+- [[Cloudflare-traefik]]
+- [[Diagram for Luxnix]]
+- [[Diagram for Luxnix]]
+- [[Diagram for Luxnix]]
+- [[Diagram for Luxnix]]
 
 ### Miscellaneous
 -[[Style Guide]]
