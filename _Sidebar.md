@@ -28,3 +28,4 @@
 - [[Home Configuration Autoconf Flow (Step-by-Step)]]
 - [[Guide to Define New Setting With Example]]
 - [[Autoconfig- create inventory.yml using Python Script]]
+- [[Updated : Generating home config files using autoconfig]]
