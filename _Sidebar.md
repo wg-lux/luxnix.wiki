@@ -40,8 +40,8 @@
 ### Figures
 - [[Diagram for Luxnix]]
 - [[Cloudflare-traefik]]
-- [[Diagram for Luxnix]]
-- [[Diagram for Luxnix]]
+- [[Forward Auth Sonarr]]
+- [[HTTP Basic Auth]]
 - [[Diagram for Luxnix]]
 - [[Diagram for Luxnix]]
 
