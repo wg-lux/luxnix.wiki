@@ -42,8 +42,8 @@
 - [[Cloudflare-traefik]]
 - [[Forward Auth Sonarr]]
 - [[HTTP Basic Auth]]
-- [[Diagram for Luxnix]]
-- [[Diagram for Luxnix]]
+- [[tls-cloudflare-issue]]
+- [[update-outpost]]
 
 ### Miscellaneous
 -[[Style Guide]]
