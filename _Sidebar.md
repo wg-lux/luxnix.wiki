@@ -47,4 +47,4 @@
 - [[update-outpost]]
 
 ### Miscellaneous
--[[Style Guide]]
+- [[Style Guide]]
