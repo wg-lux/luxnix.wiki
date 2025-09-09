@@ -43,6 +43,7 @@
 - [[Forward Auth Sonarr]]
 - [[HTTP Basic Auth]]
 - [[tls-cloudflare-issue]]
+- [[Tunnel Order]]
 - [[update-outpost]]
 
 ### Miscellaneous
