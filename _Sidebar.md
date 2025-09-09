@@ -4,6 +4,7 @@
 - [[Access Management]]
 - [[Roles]]
 - [[LX Cheatsheet]]
+- [[tmux CLI Cheatsheet]]
 - [[Deployment Guide]]
 - [[Development]]
 - [[Hardware Setup]]
