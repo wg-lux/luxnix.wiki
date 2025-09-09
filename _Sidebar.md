@@ -26,3 +26,6 @@
 - [[Adding a New User Configuration]]
 - [[Maintenance & Security: Auto Update #6]]
 - [[Home Configuration Autoconf Flow (Step-by-Step)]]
+- [[Guide to Define New Setting With Example]]
+- [[Home Configuration Autoconf Flow (Step-by-Step)]]
+- [[Home Configuration Autoconf Flow (Step-by-Step)]]
