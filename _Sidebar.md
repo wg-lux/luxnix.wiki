@@ -12,6 +12,12 @@
 - [[Security]]
 - [[Service Architecture]]
 - [[User Management]]
+- [[Systemd tmpfiles Rules in NixOS]]  
+- [[Common Errors]]  
+- [[NixOs Configuration Testing with Eval]]  
+- [[System Language Change]]  
+- [[Roles Documentation]]  
+
 
 
 ### Database Documentation
